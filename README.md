@@ -1,6 +1,6 @@
 # ABAP AI Bridge: Installation of the demos
 
-Installs the [demos](https://github.com/abap-ai-bridge/ai-bridge-demo) of the [ABAP AI Bridge](https://github.com/abap-ai-bridge/ai-bridge-base) with the [abapgit-installation-kit](https://github.com/brandeis-consulting/abapgit-installation-kit), and nothing else. This repository holds only the [description](installer/installation-descriptor.json) for the kit, no ABAP code.
+Installs the [demos](https://github.com/abap-ai-bridge/ai-bridge-demo) of the [ABAP AI Bridge](https://github.com/abap-ai-bridge/ai-bridge) with the [abapgit-installation-kit](https://github.com/brandeis-consulting/abapgit-installation-kit), and nothing else. This repository holds only the [description](installer/installation-descriptor.json) for the kit, no ABAP code.
 
 **The bridge must already be installed**, for S/4HANA and ABAP Platform from 2023 on with [ai-bridge-s4-install](https://github.com/abap-ai-bridge/ai-bridge-s4-install). That includes [ai-bridge-fiori](https://github.com/abap-ai-bridge/ai-bridge-fiori), which the purchase order demo needs for its tools on RAP objects. Without the bridge the demos cannot be activated. The kit does not check this.
 
