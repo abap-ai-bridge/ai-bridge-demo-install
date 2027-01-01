@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "version": "0.1.0",
+  "rootLanguageVersion": "AC",
+  "repositories": [
+    {
+      "name": "Demos",
+      "url": "https://github.com/abap-ai-bridge/ai-bridge-demo",
+      "package": "ZAIB_DEMO",
+      "optional": false,
+      "dependsOn": [],
+      "description": "demos with invented data, not for production"
+    }
+  ]
+}
